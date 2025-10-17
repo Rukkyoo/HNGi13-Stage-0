@@ -1,4 +1,4 @@
-(# Profile Card (Responsive)
+Profile Card (Responsive)
 
 This is a small, responsive profile card demo built with plain HTML, CSS and JavaScript. It is designed to look good on mobile, tablet, and desktop. The layout stacks content on small screens and places the avatar to the left of the text on wider screens.
 
@@ -76,4 +76,4 @@ Technologies Used
 - JavaScript (ES6) - DOM manipulation, Date API
 
 License
-This repository is a simple demo — adapt and reuse as you see fit. )
+This repository is a simple demo — adapt and reuse as you see fit. :)
