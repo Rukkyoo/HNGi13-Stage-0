@@ -69,9 +69,20 @@ body {
   overflow-wrap: break-word;
 }
 
+.user-time-container{
+    display: flex;
+    justify-content: center;
+    height: fit-content;
+}
+
 .user-time {
   text-align: center;
-  color: #718096;
+  color: black;
+  background: rgb(220, 219, 219);
+  padding: 0.1rem 1rem;
+  border-radius: 20px;
+  border: rgb(112, 112, 226) 2px solid;
+  width: fit-content;
   font-size: 0.85rem;
   font-weight: 500;
 }

@@ -6,17 +6,10 @@ document.addEventListener("DOMContentLoaded", function () {
   function updateTime() {
     if (!timeEl) return;
     const now = new Date();
-    const opts = {
-      weekday: "long",
-      year: "numeric",
-      month: "short",
-      day: "numeric",
-    };
-    const date = now.toLocaleDateString(undefined, opts);
-    const time = now.toLocaleTimeString();
-    timeEl.textContent = `It's ${date} and the time is  ${time}`;
+    const timestamp = now.getTime();
+    timeEl.textContent = timestamp;
   }
 
   updateTime();
-  setInterval(updateTime, 1000);
+  setInterval(updateTime, 1000);   
 });
