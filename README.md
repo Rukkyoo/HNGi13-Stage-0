@@ -4,54 +4,76 @@ This is a small, responsive profile card demo built with plain HTML, CSS and Jav
 
 Features
 
-- Mobile-first responsive layout (stacked -> two-column at wider breakpoints)
-- Controlled bio truncation (4-line clamp) with accessible "Show more" / "Show less" toggle
-- Live local time display (updates every second)
-- Focus styles and ARIA attributes for keyboard/screen-reader accessibility
+- Fully Responsive Design - Adapts seamlessly from mobile to desktop
+- Live Clock - Real-time date and time display that updates every second
+- Modern Layout - CSS Grid-based layout that transforms at different screen sizes
+- Semantic HTML - Accessible markup with proper ARIA labels
+- Zero Dependencies - Pure vanilla JavaScript, no frameworks needed
+- Clean Design - Professional styling with smooth transitions
 
-Files
+Project Structure
 
 - `index.html` — the page markup
 - `style.css` — responsive, robust CSS; mobile-first
 - `index.js` — small script for bio toggle and live time
 - `images/` — contains the avatar image
+- `README.md` — This file
+
+Installation
+
+Clone or download this repository
+
+   git clone https://github.com/Rukkyoo/HNGi13-Stage-0.git
+
+Add your profile image
+
+- Create an images folder in the project root
+- Add your profile photo as Michael-Omonedo-Image.jpg (or update the path in index.html)
 
 How to run
 
-1. Open `index.html` in any modern browser. No build tools or server required.
-2. For local testing with a simple static server (optional):
+- Install the "Live Server" extension
+- Right-click on index.html
+- Select "Open with Live Server"
 
-   - If you have Python 3 installed:
+ Responsive Breakpoints
 
-     ```powershell
-     python -m http.server 8000
-     ```
+- Mobile (< 768px): Single column layout, centered content
+- Tablet/Desktop (≥ 768px): Two-column grid with sidebar
+- Large Desktop (≥ 1024px): Enhanced spacing and larger avatar
 
-   - Then visit `http://localhost:8000` in your browser.
+Testing
 
-Design choices and notes
-
-- Mobile-first CSS: the stylesheet is written mobile-first with a breakpoint at 720px to switch to a horizontal layout.
-- Bio truncation: implemented using the `-webkit-line-clamp` approach for multi-line truncation. A JavaScript toggle adds/removes a class to expand/collapse the bio; the button updates `aria-expanded` for screen readers.
-- Accessibility: links and controls have visible focus outlines. The live time uses `aria-live` in the DOM to announce updates to assistive tech.
-- Flexibility: the CSS uses fluid widths and `word-break: break-word` to avoid layout breaking on long text or URLs.
+The component includes data-testid attributes for automated testing:
+- test-profile-card - Main container
+- test-user-name - Name heading
+- test-user-avatar - Profile image
+- test-user-bio - Biography text
+- test-user-time - Live clock display
+- test-user-social-links - Social links container
+- test-user-social-twitter - Twitter link
+- test-user-social-linkedin - LinkedIn link
+- test-user-social-github - GitHub link
+- test-user-hobbies - Hobbies section
+- test-user-dislikes - Dislikes section
 
 Browser support
 
-- The card uses modern, widely-supported CSS and JavaScript. `-webkit-line-clamp` is used for the bio truncation — this works in WebKit-based browsers and Blink (Chrome, Edge, Safari). On older browsers the bio will simply show full text (no truncation).
+Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)Chrome (latest)
+- Firefox (latest)
+- Safari (latest)
+- Edge (latest)
+- Mobile browsers (iOS Safari, Chrome Mobile)
 
-Testing checklist
+Technologies Used
 
-- Resize the browser to verify the layout stacks on small widths and switches to horizontal on wider screens.
-- Tab through interactive controls: social links and the "Show more" button should receive focus.
-- Click the "Show more" button to expand/collapse the bio; verify the button text and `aria-expanded` change.
-
-Next steps / improvements
-
-- Progressive enhancement: detect support for `line-clamp` and provide a CSS-only fallback.
-- Add CSS variables for theming and allow dark-mode styles.
-- Add unit/visual tests (Jest + jsdom or Playwright) for the expand/collapse behavior and layout snapshots.
-- Improve image loading with `loading="lazy"` and srcset for responsive images.
+- HTML5 - Semantic markup
+- CSS3 - Grid, Flexbox, Media Queries
+- JavaScript (ES6) - DOM manipulation, Date API
 
 License
-This repository is a simple demo — adapt and reuse as you see fit.)
+This repository is a simple demo — adapt and reuse as you see fit. )
